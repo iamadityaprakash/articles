@@ -15,3 +15,7 @@ format:
     theme: cosmo
     css: styles.css
     date-format: "D MMMM YYYY"
+    include-after-body:
+      text: |
+        <script type="module" src="https://static.cloudflareinsights.com/beacon.min.js"
+                data-cf-beacon='{"token": "3a2da7da45cf42258067bdfb392d3511"}'></script>
