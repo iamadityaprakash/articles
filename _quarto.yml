@@ -1,5 +1,7 @@
 project:
   type: website
+  pre-render: python3 _scripts/canonical_urls.py prepare
+  post-render: python3 _scripts/canonical_urls.py publish
 
 website:
   title: "Aditya Prakash"
@@ -12,6 +14,7 @@ website:
         href: index.xml
 format:
   html:
+    canonical-url: true
     theme: cosmo
     css: styles.css
     date-format: "D MMMM YYYY"
