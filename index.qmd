@@ -1,0 +1,12 @@
+---
+title: "Articles"
+listing:
+  contents: posts
+  feed: true
+  sort: "date desc"
+  type: default
+  fields: [date, title, description]
+  sort-ui: false
+  filter-ui: false
+page-layout: article
+---
