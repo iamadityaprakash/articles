@@ -1,0 +1,5 @@
+main.content > p,
+main.content section > p,
+main.content section li {
+  line-height: 1.65;
+}
