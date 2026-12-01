@@ -1,0 +1,129 @@
+---
+title: "The Economic Conundrum of Frontier AI"
+author: "Aditya Prakash"
+date: 2026-12-01
+description: "Who will pay for frontier intelligence if AI changes the economy that finances it?"
+toc: true
+---
+
+**TL;DR:** *The economic ecosystem financing frontier AI could be substantially disrupted by the very technology it supports. Rapid devaluation of white-collar labour as a result of the AI boom could weaken household and corporate demand, while cheaper alternatives to frontier AI may capture much of the routine work, and with it the revenue that helps justify the enormous investments being made in AI infrastructure. Paradoxically, making routine intelligence cheaper could make access to frontier intelligence more expensive for those who still need it. I explore these vulnerabilities, consider alternative financing arrangements and make a case for an ecosystem in which locally acquired and maintained intelligence complements centrally developed frontier intelligence.*
+
+I recently came across an essay from Google DeepMind, *The Economics of Intelligence*, and its associated research paper, *Organizing Intelligence* [1, 2]. The authors explore how AI could overcome some of the coordination constraints that limit the size of human organisations. In their proposed supercooperative regime, several sufficiently scalable industries could become concentrated in a small number of large, predominantly AI-operated firms.
+
+While reading about this possible future, I found myself contemplating a conundrum: **would such a transformation be economically sustainable for the very organisations developing frontier AI?** A significant part of the world economy is supported by people employed by corporations, who are also consumers and investors. Frontier AI providers are developing a technology that could substantially alter this ecosystem, while simultaneously making enormous financial commitments based on expectations of future revenues from it. I am not an economist, nor do I have a statistical model of what the post-automation economy will look like. This essay is an attempt to reason through the economic implications of the future envisaged by the DeepMind researchers and to explore potential alternatives.
+
+## The economic consequences of labour devaluation
+
+**The economic gains from automation for a corporation need not translate into economic gains for the economy at large, particularly during a rapid transition.** If ten employees can do the work previously done by twenty, a corporation can increase its output or reduce its operational expenditure by reducing its workforce. However, what constitutes labour expenditure for a corporation is a source of income for its employees. Even if a displaced software engineer finds employment at 40% lower pay, their ability to participate in the economy is substantially diminished.
+
+Consider Bengaluru, the city where I live. One cannot travel through certain parts of the city without noticing the sheer volume of office complexes and high-end apartments under construction. Many of these projects are based on expectations of continued growth in employment, commercial activity and the purchasing power of a relatively well-paid workforce. What happens if these assumptions change for the worse before construction is completed? A corporation may need less office space once its current leases expire, and employees contemplating the purchase of a home may prefer to retain their savings rather than take on a mortgage/home-loan. A real-estate developer who has already committed capital cannot change their plans with the same degree of flexibility, even if the demand suddenly diminishes.
+
+In the first half of 2026, Hyderabad (another big IT hub in India) reported an unsold residential inventory of approximately 143,000 units, an increase of 21% over the preceding year [3]. I am not suggesting that an AI boom caused this, but the example illustrates the exposure of long-term investments to changing expectations of future demand. A widespread reduction in white-collar earnings, due to an AI boom or other reasons, could propagate through real estate, banking, construction, retail, hospitality, education and several other industries.
+
+There will be some degree of self-correction. For example, data from the National Student Clearinghouse (a US-based nonprofit specialising in educational data) indicate that undergraduate enrolment in computer and information science at four-year institutions in the US declined by 12.4% in the fall of 2026 compared with the preceding year [4], although the data do not establish the reason. Even if the next generation responds to changing employment prospects by choosing a different career, this does little to address the financial commitments of the current generation, who have spent years perfecting their trade in software development or IT in general. There is a significant difference between the economy gradually adjusting to the effects of the AI boom and the economic consequences for impacted individuals during that transition.
+
+This brings me back to the prospect raised by the DeepMind researchers of several industries becoming dominated by a few AI-heavy corporations. Much of the wealth of their owners would still reside in equity valuations reflecting expectations of future earnings. If such an economic transition were to substantially erode household purchasing power, who would buy enough of the products and services of these corporations to sustain those valuations? A correction in asset prices could, in turn, negatively affect the capital markets that finance further investment.
+
+## Committed capital, uncertain demand
+
+**Frontier AI providers make long-term commitments to infrastructure, but much of their customers' expenditure carries no such commitment.** Customers have every incentive to reduce their expenditure when a cheaper alternative becomes available. The risks associated with long-term infrastructure investments are not unique to AI. The railroad boom of the nineteenth century and the telecommunications boom of the late 1990s both attracted considerable capital before undergoing financial corrections [5, 6]. Several of the original investors lost money, but subsequent investors and the wider economy benefited from the infrastructure they left behind.
+
+Not every large-scale technological investment, however, has undergone such a financial correction. The growth of cloud computing demonstrates that substantial investments in computational infrastructure can be commercially sustainable. Cloud computing emerged largely by offering a more flexible means of meeting an established demand for computation [7, 8]. My concern with frontier AI is whether its anticipated demand will materialise when the technology itself could substantially alter the economic ecosystem generating that demand.
+
+I wonder whether a correction in AI infrastructure investment would leave behind equally long-lived assets. A strand of fibre-optic cable installed several decades ago may still be useful today, whereas a GPU procured for frontier AI may lose its economic competitiveness within a few years. This does not mean that older GPUs become unusable; I continue to conduct much of my research using one purchased in 2020. However, the operating cost of older hardware relative to newer hardware could limit its economic value to subsequent investors. AI also requires continuing expenditure on electricity, cooling and other resources. Switching off idle hardware can reduce operating costs, but does not recover the capital already committed.
+
+To appreciate the scale of these commitments, consider Anthropic. In its November 2026 filings, the company disclosed approximately $451.6 billion in purchase and lease commitments expected to be incurred by the end of 2030, with a substantial portion relating to compute and infrastructure [9].
+
+Interestingly, approximately 79% of its revenue during the first nine months of 2026 was consumption-based (customers paying according to usage), with the remainder subscription-based [9]. While some enterprise customers have entered into contracts with minimum spending commitments, centralised infrastructure also offers the advantage of pooling demand across customers. But what happens if many of them simultaneously reduce their consumption in response to the same macroeconomic pressures?
+
+**This is where the two economic vulnerabilities converge: the economic ecosystem that AI helps transform could weaken the demand needed to sustain the infrastructure built in anticipation of it.**
+
+## Will automation sustain demand for frontier intelligence?
+
+**Corporate expenditure on AI may initially increase as expenditure on human labour falls, but I would not assume that one can indefinitely substitute for the other.** From my experience in the technology industry, one of the most useful applications of AI is as an assistant to an employee. There is, however, a considerable difference between using AI to develop software and entrusting an autonomous agent with responsibility for a production system. The latter requires confidence in reliability, security, and most importantly accountability.
+
+There is a less obvious cost too. A software engineer acquires knowledge of the system while implementing it, which a principal engineer can subsequently draw upon. With agent-generated software, that expertise may have to be explicitly retained or reconstructed. Another agent can help analyse the code and develop tests, but someone must still establish what the software was intended to accomplish. The cost of producing software may decline much faster than the cost of understanding and validating it.
+
+Corporations will treat AI expenditure too as a resource cost that needs to be optimised. For example, in June 2026, Bloomberg reported that Uber had introduced spending limits on certain AI coding tools after exhausting its AI budget earlier that year [10].
+
+**The irony is that one of the most promising applications of AI may itself become a target for cost optimisation through further application of AI.**
+
+Furthermore, AI has made it economically feasible to address years of accumulated technical debt, security vulnerabilities and poorly maintained documentation. This represents a finite backlog rather than a recurring flow of work. While cheaper software development may make previously uneconomical projects viable, it would be a mistake to equate the demand for frontier intelligence during its initial adoption with sustained demand for it.
+
+## The competitive challenge: When general intelligence becomes excessive
+
+**Even if the economy navigates the transition successfully, competitive forces could make a substantial proportion of routine work less dependent on frontier intelligence.** Consider a small or medium-sized corporation that needs to maintain its software, periodically introduce features and undertake routine analysis. Does it necessarily require access to a model capable of answering advanced questions in quantum mechanics, biochemistry and philosophy? The fact that one model can perform all these tasks is a remarkable achievement; whether it is economical to use it for all of them is another question.
+
+If a smaller model can perform the recurring tasks adequately, either locally or through a cheaper shared service, there is a reasonable incentive to adopt it and reserve frontier intelligence for more difficult problems. Local deployment has its own hardware and maintenance costs, while centralised services benefit from pooling intermittent demand. I would expect the choice to vary with the nature and frequency of the work. Frontier labs themselves may also offer cheaper alternatives.
+
+The price of obtaining a given level of performance on selected AI benchmarks has been declining approximately thirteenfold per year since 2023, according to Epoch AI's September 2026 estimates [11]. The significance of this trend is that a corporation may be able to meet its existing requirements using progressively cheaper models, without paying for the additional capabilities at the frontier. The cost of advancing that frontier need not decline at the same rate.
+
+What happens when much of the commercially attractive work being undertaken by frontier models no longer requires frontier intelligence? Frontier providers may find themselves having to finance infrastructure committed to on the assumption of substantially broader demand, using the revenues from a narrower set of customers and applications that genuinely require frontier capabilities.
+
+## The cross-subsidy paradox
+
+**As a researcher, I rely on frontier intelligence, which may be partly financed by the very routine activities that I would prefer to see served by cheaper or locally hosted models.** These models have enabled me to explore ideas, challenge assumptions and develop prototypes considerably faster. Even when my explorations lead nowhere, reaching a negative conclusion sooner is itself valuable. There is even some irony in the writing of this essay, where I have used centrally maintained frontier intelligence to help me fine-tune an argument in favour of locally maintained intelligence.
+
+I am not convinced that people using frontier intelligence in this manner constitute a sufficiently large market to finance its development at the present scale. Profitable routine corporate workloads could help fund the research and infrastructure on which we rely, while subscriptions from infrequent users could help subsidise those who make more intensive use of expensive capabilities. **The paradox is that making routine intelligence cheaper could make access to frontier intelligence more expensive for those who still need it.**
+
+## A possible future: From bits to atoms, and the CERN model
+
+**If frontier intelligence remains expensive, we may have to find other ways of funding it and different kinds of problems to justify its cost.** As the production of software and other digital artefacts becomes cheaper, investment and labour may increasingly gravitate towards addressing physical constraints in areas such as energy, materials, food production and infrastructure. This does not mean software becomes irrelevant, or that these industries will absorb all displaced labour. On the contrary, frontier intelligence could become an increasingly valuable tool in addressing these problems, such as discovering new materials for energy storage, developing more energy-efficient industrial processes or accelerating drug discovery. AI is already being applied in these areas, often through specialised models [12, 13, 14].
+
+Consider an industrial process whose energy requirements are substantially reduced through a discovery facilitated by frontier intelligence. The economic benefits could continue to accrue for decades without requiring continued expenditure on the intelligence that facilitated the discovery. The development of transformative technologies with the assistance of frontier AI may therefore generate substantial economic benefits, but without necessarily generating proportionately large revenues for its providers.
+
+One possibility is an arrangement somewhat analogous to CERN, where governments, research institutions and potentially commercial organisations pool resources to develop and operate expensive scientific instruments. Under such an arrangement, frontier models could be treated as shared scientific assets rather than primarily as commodities. While such an arrangement could help sustain the development of frontier intelligence, access to it could be limited and subject to allocation.
+
+## Can architectural choices change the economics of intelligence?
+
+**My preferred outcome would be to reduce the computational and economic cost of acquiring, retaining and using intelligence, while continuing to advance its capabilities.** There is already considerable work in quantisation, distillation, sparse mixtures of experts (MoE) and conditional computation. I wonder whether we can go further by reconsidering how learning systems develop expertise over time.
+
+Consider how a child learns a language and gradually acquires foundational concepts before learning specialised subjects. A person learning a new scientific discipline does not need to relearn how to construct a sentence or perform elementary arithmetic. Could an artificial learning system develop in a somewhat similar manner?
+
+I am interested in a relatively stable language backbone on top of which a system could incrementally acquire specialised concepts, retaining previous competence and selectively activating the capabilities relevant to a problem. Distillation can transfer existing capabilities to a smaller model, and sparse MoE can reduce active computation. My question is whether a system can acquire new expertise through its own ongoing experience, grow its capabilities selectively, and do much of this learning within a local resource budget.
+
+Imagine a locally hosted software assistant that has worked with a particular code repository for several years. Rather than repeatedly reconstructing its understanding from source files and documentation, it could progressively become a resident expert whose acquired knowledge remains with the organisation. Or consider two machines leaving an assembly line with identical foundations, subsequently acquiring different expertise in their respective environments. In applications such as deep-sea or planetary exploration, the ability to learn locally could be particularly useful where connectivity cannot be taken for granted.
+
+Such systems need not operate independently of frontier intelligence. A locally maintained system could handle much of the recurring work, while consulting a more capable shared system through a paid service whenever it encounters a problem beyond its competence. There would be considerable value in retaining what was learned through these consultations rather than repeatedly paying to solve the same class of problem. Such an arrangement could also provide a source of revenue for frontier AI providers from applications that genuinely warrant their capabilities. The objective is to differentiate the computational and economic cost of intelligence according to the work being undertaken.
+
+Whether such learning architectures can offer meaningful advantages remains an open research question. They will not by themselves resolve labour displacement or income distribution. But I would prefer an ecosystem in which individuals and smaller organisations have greater autonomy over acquiring and developing the intelligence they use to participate in the economy.
+
+## Concluding thoughts
+
+I can only speculate about whether the present economic model for frontier AI will prove sustainable. Breakthroughs in computing, energy generation, model architectures or entirely new applications could make many of my concerns irrelevant, and I would welcome such an outcome. It is also possible that alternative economic arrangements would introduce challenges of their own, making them less viable than the current model. I nevertheless think there is merit in questioning an ecosystem in which the continued development of extremely valuable intelligence may depend on finding an ever-increasing number of comparatively mundane applications for it.
+
+I am not suggesting that we should stop developing frontier models. I am advocating an alternative, complementary research trajectory in which machines can acquire and maintain specialised expertise under much smaller computational and economic budgets. After all, the value of artificial intelligence should also be determined by what it enables people to accomplish, and how broadly those opportunities can be made available.
+
+---
+
+### References
+
+1. Imas, A., Koh, A., & Legg, S. (2026). [The Economics of Intelligence: How and when does AGI lead to economic transformation?](https://institute.deepmind.com/essays/the-economics-of-intelligence/). Google DeepMind Institute.
+
+2. Imas, A., Koh, A., & Legg, S. (2026). [Organizing Intelligence](https://arxiv.org/abs/2611.05417). arXiv preprint.
+
+3. Gupta, A. K. (3 September 2026). [Hyderabad Housing Market Records ₹52,913 Cr Sales in H1 CY26 as Larger Homes Drive Demand](https://www.crematrix.com/blog/hyderabad-housing-market-h1cy26/). CRE Matrix. Based on the Hyderabad Housing Report jointly published by CRE Matrix and CREDAI Hyderabad.
+
+4. National Student Clearinghouse Research Center. (2026). [Preliminary Fall Enrollment Trends](https://nscresearchcenter.org/prelim-fall-enrollment-trends/).
+
+5. Federal Reserve History. [Banking Panics of the Gilded Age](https://www.federalreservehistory.org/essays/banking-panics-of-the-gilded-age).
+
+6. Couper, E. A., Hejkal, J. P., & Wolman, A. L. (2003). [Boom and Bust in Telecommunications](https://www.richmondfed.org/publications/research/economic_quarterly/2003/fall/couperhejkalwolman). *Economic Quarterly*, 89(4). Federal Reserve Bank of Richmond.
+
+7. Amazon.com, Inc. (2020). [Form 10-K for the fiscal year ended December 31, 2019](https://www.sec.gov/Archives/edgar/data/1018724/000101872420000004/amzn-20191231x10k.htm). Sections on AWS revenue and operating income.
+
+8. Ewens, M., Nanda, R., & Rhodes-Kropf, M. (2018). [Cost of Experimentation and the Evolution of Venture Capital](https://doi.org/10.1016/j.jfineco.2018.03.001). Journal of Financial Economics, 128(3), 422–442.
+
+9. Anthropic, PBC. (November 2026). [Prospectus, Form 424B4](https://www.sec.gov/Archives/edgar/data/2130357/000162828026074944/anthropicpbc-424b4.htm). Sections on revenue, risk factors and contractual obligations.
+
+10. Lung, N. (June 2026). [Uber Caps Usage of AI Tools Like Claude Code to Manage Costs](https://news.bloomberglaw.com/artificial-intelligence/uber-caps-usage-of-ai-tools-like-claude-code-to-cut-costs-1). Bloomberg News.
+
+11. Emberson, L., & Roodman, D. (September 2026). [The Plunging Price of Thought](https://epoch.ai/publications/the-plunging-price-of-thought). Epoch AI.
+
+12. Merchant, A., et al. (2023). [Scaling deep learning for materials discovery](https://www.nature.com/articles/s41586-023-06735-9). Nature, 624, 80–85.
+
+13. International Energy Agency. (2025). [Energy and AI](https://www.iea.org/reports/energy-and-ai). IEA, Paris.
+
+14. Xu, Z., Ren, F., Wang, P., et al. (2025). [A generative AI-discovered TNIK inhibitor for idiopathic pulmonary fibrosis: a randomized phase 2a trial](https://www.nature.com/articles/s41591-025-03743-2). Nature Medicine, 31, 2602–2610.
+
+*Acknowledgement: This essay emerged from discussions with Gemini and ChatGPT, which assisted in developing, challenging and refining the arguments presented here.*
