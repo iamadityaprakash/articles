@@ -1,0 +1,13 @@
+---
+title: "Aditya Prakash"
+pagetitle: "Profile"
+page-layout: article
+---
+
+I'm an independent researcher. In [The Economic Conundrum of Frontier AI](../posts/the-economic-conundrum-of-frontier-ai/index.qmd), I ask who will pay for frontier AI if automation changes the economy that finances it.
+
+## Contact
+
+For questions about my research or writing, email [adityaprakash.mycelium@gmail.com](mailto:adityaprakash.mycelium@gmail.com).
+
+[LinkedIn](https://www.linkedin.com/in/aditya-prakash-6b234410/) · [GitHub (@iamadityaprakash)](https://github.com/iamadityaprakash)
