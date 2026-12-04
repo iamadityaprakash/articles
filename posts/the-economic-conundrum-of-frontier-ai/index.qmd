@@ -2,6 +2,7 @@
 title: "The Economic Conundrum of Frontier AI"
 author: "Aditya Prakash"
 date: 2026-12-01
+categories: [Economics of AI, Frontier AI]
 description: "Who will pay for frontier intelligence if AI changes the economy that finances it?"
 toc: true
 ---
