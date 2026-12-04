@@ -5,7 +5,8 @@ listing:
   feed: true
   sort: "date desc"
   type: default
-  fields: [date, title, description]
+  fields: [date, title, description, categories]
+  categories: true
   sort-ui: false
   filter-ui: false
 page-layout: article
